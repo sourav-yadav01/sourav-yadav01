@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Sourav Yadav 👋
 
-<!--
-**sourav-yadav01/sourav-yadav01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student
 
-Here are some ideas to get you started:
+🔐 Aspiring Cybersecurity Professional
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Currently Learning:
+- C Programming
+- Python
+- HTML & CSS
+- Cybersecurity
+
+🚀 My Goals:
+- Improve my programming skills
+- Learn Ethical Hacking
+- Build real-world projects
+- Explore new technologies
+
+### Skills I'm Learning
+`C` `Python` `HTML` `CSS` `Cybersecurity`
+
+### Connect With Me
+- GitHub: My coding journey starts here!
+
+**Learning Every Day | Building My Future in Tech** 🚀
