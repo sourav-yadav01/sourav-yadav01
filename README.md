@@ -1,4 +1,3 @@
-```markdown
 <h1 align="center">SOURAV YADAV</h1>
 
 <h3 align="center">🔐 BCA Student | Aspiring Cybersecurity Professional</h3>
@@ -33,23 +32,6 @@ Hi! I'm Sourav Yadav, a BCA student passionate about programming, technology and
 - 🔍 Ethical Hacking Fundamentals
 
 **My Goal:** To build a career in Cybersecurity through continuous learning and practice.
-
----
-
-## 💻 Languages & Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,html" />
-</p>
-
-## 📚 Upcoming Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,css" />
-</p>
-
-- Python — January 2027
-- CSS — Upcoming
 
 ---
 
@@ -101,11 +83,22 @@ My C programming practice and projects.
 
 ---
 
-## 🧑‍💻 My Technologies
+## 💻 Languages & Technologies
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,html,python,css" />
+  <img src="https://skillicons.dev/icons?i=c,html" />
 </p>
+
+### 📚 Upcoming Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,css" />
+</p>
+
+- Python — January 2027
+- CSS — Upcoming
+
+---
 
 ## 🔐 Cybersecurity Focus
 
@@ -113,6 +106,7 @@ My C programming practice and projects.
   <img src="https://img.shields.io/badge/CYBERSECURITY-00A86B?style=for-the-badge" />
   <img src="https://img.shields.io/badge/ETHICAL_HACKING-007ACC?style=for-the-badge" />
   <img src="https://img.shields.io/badge/INFORMATION_SECURITY-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/NETWORKING-FF8C00?style=for-the-badge" />
 </p>
 
 ---
@@ -120,4 +114,3 @@ My C programming practice and projects.
 <h3 align="center">🔐 Learning Today | Securing Tomorrow</h3>
 
 <p align="center">⭐ Thanks for visiting my profile!</p>
-```
