@@ -2,19 +2,13 @@
 
 \<!-- HEADER BANNER -->
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:090979,100:00D4FF&height=220&section=header&text=SOURAV%20YADAV&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=LEARN%20%7C%20BUILD%20%7C%20SECURE&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:020024,50:090979,100:00D4FF\&height=220\&section=header\&text=SOURAV%20YADAV\&fontSize=48\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=LEARN%20%7C%20BUILD%20%7C%20SECURE\&descAlignY=58\&descSize=17)" width="100%" />
-\</p>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:090979,100:00D4FF&height=220&section=header&text=SOURAV%20YADAV&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=LEARN%20%7C%20BUILD%20%7C%20SECURE&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:020024,50:090979,100:00D4FF\&height=220\&section=header\&text=SOURAV%20YADAV\&fontSize=48\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=LEARN%20%7C%20BUILD%20%7C%20SECURE\&descAlignY=58\&descSize=17)" width="100%" /> \</p>
 
 \<h2 align="center">🔐 Aspiring Cybersecurity Professional\</h2>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=BCA+Student;Learning+C+Programming+and+HTML;Exploring+Cybersecurity;Building+My+Future+in+Technology](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=00D4FF\&center=true\&vCenter=true\&width=600\&lines=BCA+Student;Learning+C+Programming+and+HTML;Exploring+Cybersecurity;Building+My+Future+in+Technology)" />
-\</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=BCA+Student;Learning+C+Programming+and+HTML;Exploring+Cybersecurity;Building+My+Future+in+Technology](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=00D4FF\&center=true\&vCenter=true\&width=600\&lines=BCA+Student;Learning+C+Programming+and+HTML;Exploring+Cybersecurity;Building+My+Future+in+Technology)" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=sourav-yadav01&label=PROFILE%20VIEWS&color=blue&style=for-the-badge](https://komarev.com/ghpvc/?username=sourav-yadav01\&label=PROFILE%20VIEWS\&color=blue\&style=for-the-badge)" />
-\</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=sourav-yadav01&label=PROFILE%20VIEWS&color=blue&style=for-the-badge](https://komarev.com/ghpvc/?username=sourav-yadav01\&label=PROFILE%20VIEWS\&color=blue\&style=for-the-badge)" /> \</p>
 
 ---
 
@@ -48,15 +42,11 @@ Cybersecurity is my main career interest. I want to understand how technology an
 
 ## 💻 Languages & Technologies
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,html](https://skillicons.dev/icons?i=c,html)" />
-\</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=c,html](https://skillicons.dev/icons?i=c,html)" /> \</p>
 
 ### 📚 Upcoming Learning
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,css](https://skillicons.dev/icons?i=python,css)" />
-\</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,css](https://skillicons.dev/icons?i=python,css)" /> \</p>
 
 - Python — January 2027
 - CSS — Upcoming
@@ -76,12 +66,7 @@ Cybersecurity is my main career interest. I want to understand how technology an
 
 ## 🚀 My Learning Journey
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/STEP_01-LEARN-007ACC?style=for-the-badge](https://img.shields.io/badge/STEP_01-LEARN-007ACC?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/STEP_02-PRACTICE-00A86B?style=for-the-badge](https://img.shields.io/badge/STEP_02-PRACTICE-00A86B?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/STEP_03-BUILD-8A2BE2?style=for-the-badge](https://img.shields.io/badge/STEP_03-BUILD-8A2BE2?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/STEP_04-IMPROVE-FF8C00?style=for-the-badge](https://img.shields.io/badge/STEP_04-IMPROVE-FF8C00?style=for-the-badge)" />
-\</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/STEP_01-LEARN-007ACC?style=for-the-badge](https://img.shields.io/badge/STEP_01-LEARN-007ACC?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/STEP_02-PRACTICE-00A86B?style=for-the-badge](https://img.shields.io/badge/STEP_02-PRACTICE-00A86B?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/STEP_03-BUILD-8A2BE2?style=for-the-badge](https://img.shields.io/badge/STEP_03-BUILD-8A2BE2?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/STEP_04-IMPROVE-FF8C00?style=for-the-badge](https://img.shields.io/badge/STEP_04-IMPROVE-FF8C00?style=for-the-badge)" /> \</p>
 
 ---
 
@@ -89,17 +74,22 @@ Cybersecurity is my main career interest. I want to understand how technology an
 
 ### 💻 C Programming
 
-My beginner-level C programming practice and projects.
+My C programming practice and projects.
 
-\<p>   \<a href="[https://github.com/sourav-yadav01/C-Programming](https://github.com/sourav-yadav01/C-Programming)">     \<img src="[https://img.shields.io/badge/View%20My%20C%20Projects-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View%20My%20C%20Projects-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+\<p align="center">   \<a href="[https://github.com/sourav-yadav01/C-Programming](https://github.com/sourav-yadav01/C-Programming)">     \<img src="[https://img.shields.io/badge/VIEW_MY_C_PROJECTS-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW_MY_C_PROJECTS-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=sourav-yadav01&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sourav-yadav01\&show_icons=true\&theme=tokyonight\&hide_border=true)" width="49%" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sourav-yadav01&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sourav-yadav01\&layout=compact\&theme=tokyonight\&hide_border=true)" width="49%" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=sourav-yadav01&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sourav-yadav01\&show_icons=true\&theme=tokyonight\&hide_border=true)" width="49%" />
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sourav-yadav01&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sourav-yadav01\&layout=compact\&theme=tokyonight\&hide_border=true)" width="49%" />
+\</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=sourav-yadav01&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sourav-yadav01\&theme=tokyonight\&hide_border=true)" width="75%" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=sourav-yadav01&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sourav-yadav01\&theme=tokyonight\&hide_border=true)" width="75%" />
+\</p>
 
 ---
 
@@ -115,7 +105,7 @@ My beginner-level C programming practice and projects.
 
 \<p align="center">
 &#x20; \<a href="[https://github.com/sourav-yadav01](https://github.com/sourav-yadav01)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20;   \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
 &#x20; \</a>
 \</p>
 
@@ -129,6 +119,4 @@ My beginner-level C programming practice and projects.
 
 \<!-- FOOTER -->
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:090979,100:00D4FF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:020024,50:090979,100:00D4FF\&height=100\&section=footer)" width="100%" />
-\</p>
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:090979,100:00D4FF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:020024,50:090979,100:00D4FF\&height=100\&section=footer)" width="100%" /> \</p>
