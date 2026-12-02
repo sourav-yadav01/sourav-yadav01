@@ -26,6 +26,9 @@ Hi! I'm **Sourav Yadav**, a BCA student passionate about programming, technology
 ---
 
 ## 🔐 Cybersecurity Interests
+<p align="center">
+  <img src="https://img.shields.io/badge/CYBERSECURITY-00A86B?style=for-the-badge" />
+</p>
 
 - 🌐 Computer Networking
 - 🐧 Linux Fundamentals
@@ -46,25 +49,16 @@ Hi! I'm **Sourav Yadav**, a BCA student passionate about programming, technology
 ## 📚 Upcoming Technologies
 
 <p align="center">
-&#x20; <img src="[https://skillicons.dev/icons?i=python,css](https://skillicons.dev/icons?i=python,css)" />
+  <img src="https://skillicons.dev/icons?i=python,css" />
 </p>
-
-- Python — January 2027
-- CSS — Upcoming
-
----
 
 ## 🛠️ My Learning Journey
 
 <p align="center">
-&#x20; <img src="[https://img.shields.io/badge/01-LEARN-007ACC?style=for-the-badge](https://img.shields.io/badge/01-LEARN-007ACC?style=for-the-badge)" />
-&#x20; <img src="[https://img.shields.io/badge/02-PRACTICE-00A86B?style=for-the-badge](https://img.shields.io/badge/02-PRACTICE-00A86B?style=for-the-badge)" />
-&#x20; <img src="[https://img.shields.io/badge/03-BUILD-8A2BE2?style=for-the-badge](https://img.shields.io/badge/03-BUILD-8A2BE2?style=for-the-badge)" />
-&#x20; <img src="[https://img.shields.io/badge/04-IMPROVE-FF8C00?style=for-the-badge](https://img.shields.io/badge/04-IMPROVE-FF8C00?style=for-the-badge)" />
+  <img src="https://img.shields.io/badge/LEARN-007ACC?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PRACTICE-00A86B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BUILD-8A2BE2?style=for-the-badge" />
 </p>
-
----
-
 ## 🎯 My Goals
 
 - Master programming fundamentals
