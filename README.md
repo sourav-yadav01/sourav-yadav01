@@ -41,6 +41,9 @@ Hi! I'm **Sourav Yadav**, a BCA student passionate about programming, technology
 ---
 
 ## 💻 Languages & Technologies
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,html" />
+</p>
 
 <p align="center">
 &#x20; <img src="[https://skillicons.dev/icons?i=c,html](https://skillicons.dev/icons?i=c,html)" />
