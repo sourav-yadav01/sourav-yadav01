@@ -1,4 +1,6 @@
-&#x20;\<!-- HEADER BANNER -->
+
+
+\<!-- HEADER BANNER -->
 
 \<p align="center">
 &#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:090979,100:00D4FF&height=220&section=header&text=SOURAV%20YADAV&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=LEARN%20%7C%20BUILD%20%7C%20SECURE&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:020024,50:090979,100:00D4FF\&height=220\&section=header\&text=SOURAV%20YADAV\&fontSize=48\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=LEARN%20%7C%20BUILD%20%7C%20SECURE\&descAlignY=58\&descSize=17)" width="100%" />
@@ -33,8 +35,6 @@ Hi! I'm **Sourav Yadav**, a BCA student passionate about technology, programming
 ## 🔐 My Cybersecurity Interest
 
 Cybersecurity is my main career interest. I want to understand how technology and digital systems can be protected.
-
-My learning interests include:
 
 - 🌐 Computer Networking
 - 🐧 Linux Fundamentals
@@ -91,24 +91,15 @@ My learning interests include:
 
 My beginner-level C programming practice and projects.
 
-\<p>
-&#x20; \<a href="[https://github.com/sourav-yadav01/C-programming](https://github.com/sourav-yadav01/C-programming)">
-&#x20;   \<img src="[https://img.shields.io/badge/View%20My%20C%20Projects-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View%20My%20C%20Projects-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+\<p>   \<a href="[https://github.com/sourav-yadav01/C-Programming](https://github.com/sourav-yadav01/C-Programming)">     \<img src="[https://img.shields.io/badge/View%20My%20C%20Projects-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View%20My%20C%20Projects-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=sourav-yadav01&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sourav-yadav01\&show_icons=true\&theme=tokyonight\&hide_border=true)" width="49%" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sourav-yadav01&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sourav-yadav01\&layout=compact\&theme=tokyonight\&hide_border=true)" width="49%" />
-\</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=sourav-yadav01&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=sourav-yadav01\&show_icons=true\&theme=tokyonight\&hide_border=true)" width="49%" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sourav-yadav01&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=sourav-yadav01\&layout=compact\&theme=tokyonight\&hide_border=true)" width="49%" /> \</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=sourav-yadav01&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sourav-yadav01\&theme=tokyonight\&hide_border=true)" width="75%" />
-\</p>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=sourav-yadav01&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=sourav-yadav01\&theme=tokyonight\&hide_border=true)" width="75%" /> \</p>
 
 ---
 
@@ -122,12 +113,22 @@ My beginner-level C programming practice and projects.
 
 ## 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/sourav-yadav01](https://github.com/sourav-yadav01)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+\<p align="center">
+&#x20; \<a href="[https://github.com/sourav-yadav01](https://github.com/sourav-yadav01)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-\<p align="center">   \<b>Learning Today | Securing Tomorrow 🔐\</b> \</p>
+\<p align="center">
+&#x20; \<b>Learning Today | Securing Tomorrow 🔐\</b>
+\</p>
 
-\<p align="center">   ⭐ Thanks for visiting my profile! \</p>
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my profile!
+\</p>
 
 \<!-- FOOTER -->
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:090979,100:00D4FF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:020024,50:090979,100:00D4FF\&height=100\&section=footer)" width="100%" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:090979,100:00D4FF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:020024,50:090979,100:00D4FF\&height=100\&section=footer)" width="100%" />
+\</p>
